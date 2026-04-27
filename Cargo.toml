@@ -1,0 +1,24 @@
+[package]
+name = "web_scraper"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+async-trait = "0.1"
+clap = {version = "4", features = ["derive"]}
+reqwest  =  {version = "0.12", default-features = false, features = ["rustls-tls", "gzip", "deflate", "brotli"]}
+scraper = "0.21"
+tokio = {version = "1", features = ["full"]}
+tracing = "0.1"
+tracing-subscriber = {version = "0.3", features = ["env-filter", "fmt"]}
+url = "2"
+
+[dev-dependencies]
+mockall = "0.13"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny" 
+pedantic    = "deny"
+nursery     = "deny"
